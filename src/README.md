@@ -85,3 +85,5 @@ javac *.java
 ```bash
 java Main
 ```
+## 更新紀錄
+- 完成第一版 Java 午餐盒 POS
